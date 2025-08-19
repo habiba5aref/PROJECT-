@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel</title>
+    <link rel="stylesheet" href="boots/css/bootstrap.min.css">
+    <link rel="stylesheet" href="boots/js/bootstrap.bundle.min.js">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+
+    
+</head>
+<body>
+    
+<!--Start Header-->
+ <nav class="navbar navbar-expand-lg bg-body-tertiary bg-light fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+        <img src="imgs (1)/imgs/logo.png" class="logo" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Trips
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-disabled="true">Destination</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" aria-disabled="true">Contact us</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn" type="submit">Search</button>
+         <button class="btn mx-2" type="submit">Login</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!--End Header-->
+
+<!--Start swiper-->
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="imgs (1)/imgs/slider7.jpg" class="d-block w-100">
+      <div class="carousel-caption d-none d-md-block">
+        <h3>PYRAMIDS</h3>
+        <p>we had such great time in egypt.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="imgs (1)/imgs/slider2.jpg" class="d-block w-100">
+      <div class="carousel-caption d-none d-md-block">
+        <h3>NEW YORK</h3>
+        <p>Some representative placeholder content for the second slide.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="imgs (1)/imgs/slider1.jpg" class="d-block w-100">
+      <div class="carousel-caption d-none d-md-block">
+        <h3>BANGKOK</h3>
+        <p>Some representative placeholder content for the third slide.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!--End swiper-->
+
+<!--Start Social-Icons-->
+<div class="social-media-icons">
+  <i class="fa-brands fa-facebook mb-3" style="color: #0a82de;"></i>
+  <i class="fa-brands fa-instagram mb-3" style="color: #f74d2f;"></i>
+  <i class="fa-brands fa-whatsapp mb-3" style="color: #03845d;"></i>
+  <i class="fa-brands fa-twitter mb-3" style="color: #025a9d;"></i>
+  <i class="fa-brands fa-youtube mb-3" style="color: #ff230a;"></i>
+   
+</div>
+<!--End Social-Icons-->
+
+<!--Start Accordion-->
+
+<div class="container">
+  <div class="accordion py-5" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Cairo
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body"><b>This is the first item's accordion body.</b>it is shown by default,unit the collapse plugin adds the appropriate classes that we use to
+     style each element.These classes control the overall appearance, as well as the showing and  hiding via css transitions.you can 
+     modify any of this with custom css or overriding our default variables. it's also worth noting that classes that we use to style each
+     element. These classes control the overall appearance, as well as the showing and hiding via css transitions.You can modify any of
+     this with custom css or overriding our defult variables. it's also worth noting that just about any HTML can go within the <code>.accordion-body,</code>though the transition does limit overflow.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        Bangkok
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body"><b>Bangkok, the capital of Thailand,</b> is a vibrant city known for its ornate shrines and bustling street life. The city is famous for its lively markets,
+         delicious street food, and cultural landmarks such as the Grand Palace and Wat Phra Kaew. Visitors can explore the city's many neighborhoods,
+          each with its own unique character, and experience the warmth and hospitality of the Thai people.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        New York
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body"><b>New York City,</b> often simply called New York, is the largest city in the United States. Known for its iconic landmarks such as Times Square, Central Park, 
+        and the Statue of Liberty, New York is a global hub for finance, culture, and entertainment. The city's diverse neighborhoods, world-class museums,
+         and vibrant arts scene make it a must-visit destination for travelers. plugin adds the appropriate classes that we use to style each element. 
+         These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. 
+         It’s also worth noting that just about any HTML can go within the .accordion-body, though the transition does limit overflow.</div>
+    </div>
+  </div>
+</div>
+</div>
+<!--End Accordion-->
+
+<!--Start Section 3-->
+<section class="destination">
+  <h2 class="main-title text-center mb-5">Popular Destination In Egypt</h2>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-me-6">
+       <div class="box">
+        <img src="imgs (1)/imgs/g1.png" class="img-fluid" alt="">
+        <div class="box-text">
+          <h4>Cairo</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Id iste numquam sequi architecto explicabo aut? Sit sapiente nihil sequi in.</p>
+            <button class="btn">Explore</button>
+        </div>
+       </div>
+      </div>
+      <div class="col-lg-4 col-me-6">
+       <div class="box">
+        <img src="imgs (1)/imgs/g4.png" class="img-fluid" alt="">
+        <div class="box-text">
+          <h4>Paris</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Id iste numquam sequi architecto explicabo aut? Sit sapiente nihil sequi in.</p>
+            <button class="btn">Explore</button>
+        </div>
+       </div>
+      </div>
+      <div class="col-lg-4 col-me-6">
+       <div class="box">
+        <img src="imgs (1)/imgs/g3.png" class="img-fluid" alt="">
+        <div class="box-text">
+          <h4>New York</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Id iste numquam sequi architecto explicabo aut? Sit sapiente nihil sequi in.</p>
+            <button class="btn">Explore</button>
+        </div>
+       </div>
+      </div>
+      <div class="col-lg-4 col-me-6">
+       <div class="box">
+        <img src="imgs (1)/imgs/uk.png" class="img-fluid" alt="">
+        <div class="box-text">
+          <h4>Russia</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Id iste numquam sequi architecto explicabo aut? Sit sapiente nihil sequi in.</p>
+            <button class="btn">Explore</button>
+        </div>
+       </div>
+      </div>
+      <div class="col-lg-4 col-me-6">
+       <div class="box">
+        <img src="imgs (1)/imgs/india.png" class="img-fluid" alt="">
+        <div class="box-text">
+          <h4>India</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Id iste numquam sequi architecto explicabo aut? Sit sapiente nihil sequi in.</p>
+            <button class="btn">Explore</button>
+        </div>
+       </div>
+      </div>
+      <div class="col-lg-4 col-me-6">
+       <div class="box">
+        <img src="imgs (1)/imgs/us.png" class="img-fluid" alt="">
+        <div class="box-text">
+          <h4>Calefornia</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Id iste numquam sequi architecto explicabo aut? Sit sapiente nihil sequi in.</p>
+            <button class="btn">Explore</button>
+        </div>
+       </div>
+      </div>
+      <div class="col-lg-4 col-me-6">
+       <div class="box">
+        <img src="imgs (1)/imgs/package-2.jpg" class="img-fluid" alt="">
+        <div class="box-text">
+          <h4>Tailand</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Id iste numquam sequi architecto explicabo aut? Sit sapiente nihil sequi in.</p>
+            <button class="btn">Explore</button>
+        </div>
+       </div>
+      </div>
+      <div class="col-lg-4 col-me-6">
+       <div class="box">
+        <img src="imgs (1)/imgs/package-1.jpg" class="img-fluid" alt="">
+        <div class="box-text">
+          <h4>Maldives</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Id iste numquam sequi architecto explicabo aut? Sit sapiente nihil sequi in.</p>
+            <button class="btn">Explore</button>
+        </div>
+       </div>
+       </div>
+      <div class="col-lg-4 col-me-6">
+       <div class="box">
+        <img src="imgs (1)/imgs/g6.png" class="img-fluid" alt="">
+        <div class="box-text">
+          <h4>Moscow</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Id iste numquam sequi architecto explicabo aut? Sit sapiente nihil sequi in.</p>
+            <button class="btn rounded">Explore</button>
+        </div>
+       </div>
+      </div>
+      </div>
+  </div>
+</section>
+<!--End Section 3-->
+
+<!--Start Section 4 Thanks For-->
+<section class="thanks">
+  <h2 class="main-title text-center mb-5">Thanks For </h2>
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 col-md-6">
+        <div class="wrapper">
+          <div class="overlay">
+            <div class="text-thanks">
+              <h4>All Thanks For </h4>
+              <h6>Eng/ Ahmed</h6>
+              <span>Director Of UI/UX</span>
+            </div>
+          </div>
+          <img src="imgs (1)/imgs/team_1.jpg" class="img-fluid" alt="">
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="wrapper">
+          <div class="overlay">
+            <div class="text-thanks">
+              <h4>All Thanks For </h4>
+              <h6>Eng/ Ahmed</h6>
+              <span>Director Of UI/UX</span>
+            </div>
+          </div>
+           <img src="imgs (1)/imgs/team_2.jpg" class="img-fluid" alt="">
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="wrapper">
+          <div class="overlay">
+            <div class="text-thanks">
+              <h4>All Thanks For </h4>
+              <h6>Eng/ Ahmed</h6>
+              <span>Director Of UI/UX</span>
+            </div>
+          </div>
+          <img src="imgs (1)/imgs/team_3.jpg" class="img-fluid" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--End Section 4 Thanks For-->
+
+<!--Start Section 5 News-->
+<section class="news py-5">
+  <h2 class="main-title text-center mb-5">World News </h2>
+  <div class="container"> 
+ <div class="row g-5">
+  <div class="col-lg-12 col-md-6">
+  <div class="wrapper-card d-flex justify-content-between">
+    <div class="card-info">
+      <h2>Podcast Title</h2>
+      <span>
+        <i class="fa-solid fa-calendar-days icon"></i>
+        Mon , May 25th 2023
+      </span>
+       <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.Eaque eos
+         perspiciatis ipsum labore perferendis pariatur nan,illum laborum 
+         iusto, similique odio vitae, provident cumque laudantium quidem 
+         nescidem nesciunt natus in quam?laborum iusto, similique odio vitae,
+         providentcumque laudantium quidem nesciunt natus in quam? </p>
+         <div class="control">
+          <div class="control-box">
+            <i class="fa-solid fa-bookmark"></i>
+            Podcast
+          </div>
+          <div class="control-box">
+            <i class="fa-solid fa-clock"></i>
+            55 Mins
+          </div>
+          <div class="control-box">
+            <i class="fa-solid fa-play"></i>
+            Play Ebisode
+          </div>
+         </div>
+        </div>
+       <div class="card-img">
+      <img src="imgs (1)/imgs/package-1.jpg" alt="">
+    </div>
+   </div>
+  </div>
+  <div class="col-lg-12 col-md-6">
+ <div class="wrapper-card d-flex justify-content-between">
+  <div class="card-img special">
+      <img src="imgs (1)/imgs/package-2.jpg" alt="">
+    </div>
+    <div class="card-info">
+      <h2>Podcast Title</h2>
+      <span>
+        <i class="fa-solid fa-calendar-days icon"></i>
+        Mon , May 25th 2023
+      </span>
+       <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.Eaque eos
+         perspiciatis ipsum labore perferendis pariatur nan,illum laborum 
+         iusto, similique odio vitae, provident cumque laudantium quidem 
+         nescidem nesciunt natus in quam?laborum iusto, similique odio vitae,
+         providentcumque laudantium quidem nesciunt natus in quam? </p>
+         <div class="control">
+          <div class="control-box">
+            <i class="fa-solid fa-bookmark"></i>
+            Podcast
+          </div>
+          <div class="control-box">
+            <i class="fa-solid fa-clock"></i>
+            55 Mins
+          </div>
+          <div class="control-box">
+            <i class="fa-solid fa-play"></i>
+            Play Ebisode
+          </div>
+         </div>
+        </div>
+       
+   </div>
+  </div>
+  <div class="col-lg-12 col-md-6">
+<div class="wrapper-card d-flex justify-content-between">
+    <div class="card-info">
+      <h2>Podcast Title</h2>
+      <span>
+        <i class="fa-solid fa-calendar-days icon"></i>
+        Mon , May 25th 2023
+      </span>
+       <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.Eaque eos
+         perspiciatis ipsum labore perferendis pariatur nan,illum laborum 
+         iusto, similique odio vitae, provident cumque laudantium quidem 
+         nescidem nesciunt natus in quam?laborum iusto, similique odio vitae,
+         providentcumque laudantium quidem nesciunt natus in quam? </p>
+         <div class="control">
+          <div class="control-box">
+            <i class="fa-solid fa-bookmark"></i>
+            Podcast
+          </div>
+          <div class="control-box">
+            <i class="fa-solid fa-clock"></i>
+            55 Mins
+          </div>
+          <div class="control-box">
+            <i class="fa-solid fa-play"></i>
+            Play Ebisode
+          </div>
+         </div>
+        </div>
+       <div class="card-img">
+      <img src="imgs (1)/imgs/about-img.png" width="600px" alt="">
+    </div>
+   </div>
+  </div>
+  <div class="col-lg-12 col-md-6">
+<div class="wrapper-card d-flex justify-content-between">
+   <div class="card-img special">
+      <img src="imgs (1)/imgs/destination-3.jpg" alt="">
+    </div>
+    <div class="card-info">
+      <h2>Podcast Title</h2>
+      <span>
+        <i class="fa-solid fa-calendar-days icon"></i>
+        Mon , May 25th 2023
+      </span>
+       <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.Eaque eos
+         perspiciatis ipsum labore perferendis pariatur nan,illum laborum 
+         iusto, similique odio vitae, provident cumque laudantium quidem 
+         nescidem nesciunt natus in quam?laborum iusto, similique odio vitae,
+         providentcumque laudantium quidem nesciunt natus in quam? </p>
+         <div class="control">
+          <div class="control-box">
+            <i class="fa-solid fa-bookmark"></i>
+            Podcast
+          </div>
+          <div class="control-box">
+            <i class="fa-solid fa-clock"></i>
+            55 Mins
+          </div>
+          <div class="control-box">
+            <i class="fa-solid fa-play"></i>
+            Play Ebisode
+          </div>
+         </div>
+        </div>
+      
+   </div>
+  </div>
+ </div>
+  </div> 
+</section>
+<!--End Section 5 News-->
+
+<!--Start Secion 6 Join US-->
+<section class="join">
+   <h2 class="main-title text-center mb-5">Join US</h2>
+   <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+      <div class="social-box">
+        <h4>Subscribe Now</h4>
+        <img src="imgs (1)/imgs/youtube.png" alt="">
+        <a class="d-block" href="#">Go To Link</a>
+      </div>
+    </div>
+     <div class="col-lg-3 col-md-6">
+      <div class="social-box">
+        <h4>Follow</h4>
+        <img src="imgs (1)/imgs/facebook.png" alt="">
+        <a class="d-block" href="#">Go To Link</a>
+      </div>
+    </div>
+     <div class="col-lg-3 col-md-6">
+      <div class="social-box">
+        <h4>Like The Page</h4>
+        <img src="imgs (1)/imgs/linkedin.png" alt="">
+        <a class="d-block" href="#">Go To Link</a>
+      </div>
+    </div>
+     <div class="col-lg-3 col-md-6">
+      <div class="social-box">
+        <h4>Watch Reels</h4>
+        <img src="imgs (1)/imgs/insta.png" alt="">
+        <a class="d-block" href="#">Go To Link</a>
+      </div>
+    </div>
+    </div>
+   </div>
+</section>
+<!--End Secion 6 Join US-->
+
+<!--Start Footer-->
+
+<footer class="container py-5">
+<div class="row g-4">
+<div class="col-lg-4 col-md-6">
+ <div class="footer-img">
+  <img src="imgs (1)/imgs/book-img.png" class="img-fluid" alt="">
+  <p><strong>Tel : </strong> 01092635955</p>
+  <p><strong>Address : </strong>egypt</p>
+  <p><strong>Fax : </strong> 000.00.000</p>
+  </div>
+  </div>
+
+   <div class="col-lg-4 col-md-6">
+    <h4 class="mb-4">Contact Us</h4>
+    <p>Visit Us</p>
+    <p>Take A Look</p>
+    <p>Your Health is Your Important</p>
+ </div>
+ <div class="col-lg-4 col-md-6">
+ <h4 class="mb-4">Good Company</h4>
+ <p>Services For All</p>
+ <p>Provide Best Services</p>
+ <p>You Will Be Better Than Before</p>
+ </div>
+ </div>
+</footer>
+
+<!--End Footer-->
+    <script src="main.js"></script>
+     <script src="boots/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
